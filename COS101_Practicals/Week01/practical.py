@@ -1,0 +1,10 @@
+print("Hello, world!")
+print("Welcome to COS101 Practical.")
+print("I am learning Python.")
+print("Programming begins with clear instructions.")
+print("Python is interesting.")
+print(8 / 2)
+print(5 * 7)
+print(10 + 5)
+print(9 - 1)
+
